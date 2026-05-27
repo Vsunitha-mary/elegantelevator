@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Elevators</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#ffffff;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:#0b4da2;
+      color:white;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    header h1{
+      font-size:32px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffd000;
+    }
+
+    .hero{
+      height:90vh;
+      background:linear-gradient(rgba(11,77,162,0.7), rgba(11,77,162,0.7)),
+      url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero h2{
+      font-size:65px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:24px;
+      max-width:800px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      background:#ffd000;
+      color:#0b4da2;
+      padding:15px 35px;
+      border:none;
+      border-radius:8px;
+      font-size:18px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:white;
+    }
+
+    section{
+      padding:80px 50px;
+      text-align:center;
+    }
+
+    section h3{
+      font-size:42px;
+      color:#0b4da2;
+      margin-bottom:20px;
+    }
+
+    .about p{
+      max-width:900px;
+      margin:auto;
+      font-size:20px;
+    }
+
+    .services-container{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+      margin-top:40px;
+    }
+
+    .service-card{
+      background:#f5f5f5;
+      width:300px;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .service-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .service-card h4{
+      color:#0b4da2;
+      margin-bottom:15px;
+      font-size:24px;
+    }
+
+    .contact{
+      background:#0b4da2;
+      color:white;
+    }
+
+    .contact h3{
+      color:white;
+    }
+
+    .contact p{
+      font-size:20px;
+      margin:10px 0;
+    }
+
+    footer{
+      background:#062d61;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media(max-width:768px){
+
+      header{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      nav{
+        margin-top:15px;
+      }
+
+      .hero h2{
+        font-size:42px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Elegant Elevators</h1>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+
+    <h2>Elegant Elevator Solutions</h2>	
+    <img src="elevator.jpg" width="500">										
+
+    <p>
+      Delivering safe, stylish, and modern elevator systems
+      for homes, offices, and commercial buildings.
+    </p>
+
+    <button class="btn">Explore Services</button>
+
+  </section>
+
+  <section class="about" id="about">
+
+    <h3>About Us</h3>
+
+    <p>
+      Elegant Elevators provides high-quality elevator installation,
+      maintenance, and modernization services with a focus on safety,
+      innovation, and elegant design. Our mission is to deliver smooth
+      vertical transportation solutions for every building.
+    </p>
+
+  </section>
+
+  <section id="services">
+
+    <h3>Our Services</h3>
+
+    <div class="services-container">
+
+      <div class="service-card">
+        <h4>Elevator Installation</h4>
+        <p>
+          Professional installation services for residential
+          and commercial elevators.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h4>Maintenance</h4>
+        <p>
+          Reliable maintenance and safety inspections
+          for smooth operation.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h4>Modernization</h4>
+        <p>
+          Upgrade old elevator systems with modern
+          technology and elegant designs.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="contact" id="contact">
+
+    <h3>Contact Us From Here</h3>
+
+    <p>Email: elegantelevators@email.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Location: Karnataka, India</p>
+    <p>BY Justin Joseph.P</p>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Elegant Elevators | All Rights Reserved</p>
+  </footer>
+  
+
+</body>
+</html>
